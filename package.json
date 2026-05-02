@@ -1,0 +1,33 @@
+{
+  "name": "kdp-listing-publisher",
+  "version": "0.1.0",
+  "description": "Claude Agent SDK skill: end to end KDP listing automation with Playwright plus LLM driven validation recovery.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test --import tsx tests/recovery.test.ts",
+    "publish:listing": "tsx src/index.ts"
+  },
+  "keywords": [
+    "kdp",
+    "claude-agent-sdk",
+    "playwright",
+    "browser-automation"
+  ],
+  "author": "Kerry Dean Jr",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "playwright": "^1.45.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
